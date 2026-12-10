@@ -266,3 +266,40 @@
     .dark-box { padding: 32px 16px; }
     .box-title { font-size: 28px; }
 }
+
+.box-bar span {
+    animation: movement 2.5s ease-in-out infinite;
+}
+
+.bar-green {
+    animation-delay: 0.25s !important;
+}
+
+.bar-yellow {
+    animation-delay: 0.5s !important;
+}
+
+@keyframes movement {
+    0%, 100% {
+        transform: scaleX(1);
+    }
+
+    50% {
+        transform: scaleX(0.75);
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .box-bar span {
+        animation: none;
+    }
+}
+.route-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.route-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 24px rgba(16, 42, 67, 0.1);
+    border-color: var(--blue);
+}
