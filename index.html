@@ -12,9 +12,8 @@
 
 <body>
 
-    <!-- Splash Screen -->
     <div class="splash-screen" id="splash-screen" hidden aria-hidden="true">
-        <img src="images/splash-logo.png" alt="">
+        <img src="images/logo.png" alt="">
         <h2>MoveSmart</h2>
         <p>Your journey, in your hands.</p>
 
@@ -30,7 +29,6 @@
 
     <div class="container">
 
-        <!-- Navbar -->
         <header class="navbar">
             <div class="nav-left">
                 <div class="logo-mark"></div>
@@ -58,7 +56,6 @@
 
         <main>
 
-            <!-- Hero Section -->
             <section class="hero">
                 <div class="left">
                     <span class="pill">Intercity travel, made simple</span>
@@ -87,7 +84,6 @@
                 </div>
             </section>
 
-            <!-- Search Section -->
             <section class="search-card" id="trip-search">
                 <h2 class="search-title">Where would you like to go?</h2>
 
@@ -115,15 +111,18 @@
 
                     <div class="field">
                         <label for="passengers">Passengers</label>
-                        <input type="number" id="passengers" name="passengers"
-                            min="1" max="10" value="1" required>
 
-                        <div class="passenger-arrows">
-                            <button type="button" id="increase"
-                                aria-label="Increase passengers">▲</button>
+                        <div class="passenger-control">
+                            <input type="number" id="passengers" name="passengers"
+                                min="1" max="10" value="1" required>
 
-                            <button type="button" id="decrease"
-                                aria-label="Decrease passengers">▼</button>
+                            <div class="passenger-arrows">
+                                <button type="button" id="increase"
+                                    aria-label="Increase passengers">▲</button>
+
+                                <button type="button" id="decrease"
+                                    aria-label="Decrease passengers">▼</button>
+                            </div>
                         </div>
                     </div>
 
@@ -136,7 +135,6 @@
                 <p id="search-error" aria-live="polite"></p>
             </section>
 
-            <!-- Popular Routes -->
             <section class="routes">
                 <div class="routes-head">
                     <h2 class="routes-title">Popular routes</h2>
@@ -192,7 +190,6 @@
                 </div>
             </section>
 
-            <!-- Features -->
             <section class="features">
                 <div class="feature feature-blue">
                     <h3>Seat choice</h3>
@@ -213,7 +210,6 @@
         </main>
     </div>
 
-    <!-- Footer -->
     <footer class="footer" id="help-centre">
         <div class="container">
 

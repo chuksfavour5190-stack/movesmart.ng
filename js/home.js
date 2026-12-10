@@ -40,6 +40,6 @@ if (splash && window.innerWidth <= 600 && !sessionStorage.getItem("splashShown")
 
         setTimeout(() => {
             splash.hidden = true;
-        }, 300);
-    }, 1000);
+        }, 600);
+    }, 2000);
 }
