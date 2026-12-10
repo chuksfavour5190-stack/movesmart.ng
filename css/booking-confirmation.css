@@ -1,0 +1,150 @@
+.confirm {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding: 24px 0 0;
+}
+
+.confirm-icon {
+    width: 56px;
+    height: 56px;
+    background: #E6F4EC;
+    color: #1E7A4F;
+    border-radius: 50%;
+    display: grid;
+    place-items: center;
+    margin-bottom: 20px;
+}
+
+.confirm-icon::before {
+    content: "✓";
+    font-size: 28px;
+}
+
+.confirm h1 {
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.confirm-sub {
+    margin-bottom: 20px;
+}
+
+.ticket {
+    width: 100%;
+    max-width: 463px;
+    text-align: left;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+}
+.ticket-label, .book-again {
+    color: var(--blue);
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.ticket-label {
+    text-transform: uppercase;
+}
+
+.ticket-code, .ticket-route {
+    margin: 6px 0;
+}
+
+.ticket-divider {
+    border: none;
+    border-top: 1px solid var(--border);
+    margin: 14px 0;
+}
+
+.confirm-sub, .ticket-date, .ticket-qr p,
+.boarding-info, #ticket-message {
+    font-size: 12px;
+    color: var(--gray);
+}
+
+.ticket-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    font-size: 12px;
+    margin-top: 14px;
+}
+
+.paid, .ticket-status {
+    color: #1E7A4F;
+    font-weight: 700;
+}
+
+.ticket-status {
+    display: inline-block;
+    background: #E6F4EC;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 11px;
+    margin-top: 14px;
+}
+
+.ticket-qr {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    border-top: 1px dashed var(--border);
+    padding-top: 16px;
+    margin-top: 16px;
+}
+
+#qrcode {
+    padding: 16px;
+    background: var(--white);
+}
+
+.boarding-info {
+    text-align: center;
+    margin-top: 12px;
+}
+
+.confirm-actions {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 16px;
+    width: 100%;
+    max-width: 463px;
+}
+
+.download-btn, .btn-light {
+    flex: 1;
+    min-height: 44px;
+    padding: 12px 20px;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 10px;
+}
+.btn-light {
+    background: var(--white);
+    color: var(--blue);
+    border: 1px solid var(--border);
+    font-weight: 600;
+}
+
+.book-again {
+    color: var(--blue);
+    font-size: 13px;
+    font-weight: 600;
+    margin-top: 24px;
+}
+
+.book-again:hover {
+    text-decoration: underline;
+}
+
+@media (max-width: 768px) {
+    .confirm h1 { font-size: 26px; }
+    .ticket { padding: 16px; }
+    .confirm-actions { flex-direction: column; }
+}

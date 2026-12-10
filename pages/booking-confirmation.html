@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Booking Confirmation | MoveSmart Nigeria</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/booking-confirmation.css">
+</head>
+<body>
+    <div class="container">
+        <header class="navbar">
+            <div class="nav-left">
+                <div class="logo-mark"></div>
+                <span class="logo-text">MoveSmart</span>
+            </div>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+
+            <div class="nav-menu" id="mobile-menu">
+                <nav class="nav-links">
+                    <a href="../index.html" class="active">Home</a>
+                    <a href="../index.html#trip-search">Book a trip</a>
+                    <a href="../index.html#help-centre">Help centre</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <a href="../index.html#help-centre" class="sign-in">Sign in</a>
+                    <a href="../index.html#help-centre" class="btn-primary">Create account</a>
+                </div>
+            </div>
+        </header>
+
+        <main class="confirm">
+            <div class="confirm-icon"></div>
+            <h1>Booking confirmed</h1>
+            <p class="confirm-sub">Your ticket is ready. Download it for your journey.</p>
+
+            <section class="ticket" id="ticket">
+                <p class="ticket-label">MoveSmart • E-ticket</p>
+                <h2 class="ticket-code" id="booking-reference">MS-2406-0831</h2>
+
+                <hr class="ticket-divider">
+
+                <h3 class="ticket-route" id="route">Abuja / FCT → Kaduna</h3>
+                <p class="ticket-date" id="trip-date">Tuesday, 24 November 2026</p>
+
+                <div class="ticket-grid">
+                    <span>Departure <strong id="departure">07:00 AM</strong></span>
+                    <span>Arrival <strong id="arrival">09:45 AM</strong></span>
+
+                    <span>Passenger <strong id="passenger-name">Sample passenger</strong></span>
+                    <span>Seat <strong id="selected-seats">03</strong></span>
+
+                    <span>Passengers <strong id="passenger-count">1 adult</strong></span>
+                    <span>Bus type <strong id="coach-type">Executive</strong></span>
+
+                    <span class="paid">Paid (Demo)</span>
+                    <span class="paid" id="total-price">₦12,800</span>
+                </div>
+
+                <span class="ticket-status">Payment confirmed (Demo)</span>
+
+                <div class="ticket-qr">
+                    <div id="qrcode"></div>
+                    <p>Scan to view journey details.</p>
+                </div>
+
+                <p class="boarding-info">Please arrive at the terminal 30 minutes before departure.</p>
+            </section>
+
+            <div class="confirm-actions">
+                <button type="button" id="download-ticket" class="btn-primary download-btn">Download ticket</button>
+                <button type="button" id="share-trip" class="btn-light">Share trip</button>
+    
+            </div>
+
+            <a href="../index.html" class="book-again">Book another trip →</a>
+            <p id="ticket-message" aria-live="polite"></p>
+        </main>
+    </div>
+
+    <footer class="footer" id="help-centre">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>MoveSmart</h2>
+                    <p>Connecting Nigeria, one journey at a time.</p>
+                    <p>Travel smarter, book easier.</p>
+
+                    <div class="footer-bar">
+                        <span class="footer-blue"></span>
+                        <span class="footer-green"></span>
+                        <span class="footer-yellow"></span>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#trip-search">Book a trip</a>
+                    <a href="signin.html">My bookings</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <a href="#">Help centre</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Contact us</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <a href="#">Privacy policy</a>
+                    <a href="#">Terms and conditions</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MoveSmart Nigeria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/html2pdf.js/0.10.1/html2pdf.bundle.min.js"></script>
+    <script src="../js/main.js"></script>
+    <script src="../js/booking-confirmation.js"></script>
+</body>
+</html>

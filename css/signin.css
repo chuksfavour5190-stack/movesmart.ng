@@ -1,0 +1,133 @@
+.signin-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    min-height: 100vh;
+}
+
+.signin-brand {
+    background: var(--navy);
+    color: var(--white);
+    padding: 48px;
+    display: flex;
+    flex-direction: column;
+}
+
+.brand-content {
+    max-width: 420px;
+    margin: auto 0;
+}
+
+.brand-content h1 {
+    font-size: 40px;
+    line-height: 1.2;
+    margin-bottom: 16px;
+}
+
+.brand-content p {
+    color: #CBD5E1;
+    font-size: 14px;
+}
+
+.brand-line {
+    height: 2px;
+    background: var(--teal);
+    margin: 40px 0 16px;
+}
+
+.brand-content span {
+    font-size: 12px;
+    text-transform: uppercase;
+}
+
+.signin-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: var(--white);
+    padding: 48px;
+}
+
+.signin-card {
+    width: 100%;
+    max-width: 400px;
+}
+
+.signin-card h2 { font-size: 32px; }
+
+.signin-card p {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+#signin-form { margin-top: 24px; }
+
+.field { margin-bottom: 16px; }
+
+.field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.field input {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.field input:focus { outline: 2px solid var(--blue); }
+
+.forgot-password {
+    display: block;
+    margin-left: auto;
+    background: none;
+    border: none;
+    color: var(--blue);
+    font-size: 12px;
+}
+
+#signin-btn, .google-btn {
+    width: 100%;
+    min-height: 44px;
+    margin-top: 16px;
+}
+
+.google-btn {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    color: var(--navy);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.separator, .account-link, .demo-note {
+    text-align: center;
+    margin-top: 24px;
+}
+
+.separator { font-size: 12px; color: var(--gray); }
+.account-link a { color: var(--blue); font-weight: 600; }
+
+#signin-message {
+    color: #DC2626;
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+.google-btn:disabled, .forgot-password:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .signin-layout { grid-template-columns: 1fr; }
+    .signin-brand, .signin-content { padding: 24px; }
+    .brand-content { margin-top: 40px; }
+    .brand-content h1 { font-size: 32px; }
+    .signin-card h2 { font-size: 26px; }
+}

@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Seat Selection | MoveSmart Nigeria</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/seat-selection.css">
+</head>
+<body>
+    <div class="container">
+        <header class="navbar">
+            <div class="nav-left">
+                <div class="logo-mark"></div>
+                <span class="logo-text">MoveSmart</span>
+            </div>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="mobile-menu">☰</button>
+
+            <div class="nav-menu" id="mobile-menu">
+                <nav class="nav-links">
+                    <a href="../index.html" class="active">Home</a>
+                    <a href="../index.html#trip-search">Book a trip</a>
+                     <a href="../index.html#help-centre">Help centre</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <a href="signin.html" class="sign-in">Sign in</a>
+                    <a href="signup.html" class="btn-primary">Create account</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section class="seat-heading">
+                <h1>Choose your seat</h1>
+                <p id="journey-summary" class="journey-summary">Abuja → Kaduna • 07:00 AM departure • 2h 45m</p>
+            </section>
+
+            <div class="seat-layout">
+                <section class="seat-card">
+                    <h2 id="coach-type">Executive coach • 2 + 2 seating</h2>
+                    <p class="driver">Front / Driver</p>
+
+                    <div class="seat-grid" id="seat-grid"></div>
+
+                    <div class="seat-legend">
+                        <span class="available-label">Available</span>
+                        <span class="selected-label">Selected</span>
+                        <span class="occupied-label">Occupied</span>
+                    </div>
+
+                    <div class="smart-seats">
+                        <h3>Travelling together?</h3>
+                        <p>Find available seats close to each other.</p>
+                        <button type="button" id="recommend-seats" class="btn-primary">Recommend seats</button>
+                    </div>
+
+                    <p id="seat-message" aria-live="polite"></p>
+                </section>
+
+                <aside class="trip-summary">
+                    <h2>Your trip</h2>
+                    <h3 id="route">Abuja → Kaduna</h3>
+                    <p id="trip-date"></p>
+                    <p id="passenger-count">1 passenger</p>
+
+                    <div class="selected-seats">
+                        <p>Selected seats</p>
+                        <strong id="selected-seats">None</strong>
+                    </div>
+
+                    <div class="price-summary">
+                        <p>Ticket fare <span id="ticket-fare">₦0</span></p>
+                        <p>Service fee <span id="service-fee">₦0</span></p>
+                        <p class="total">Total <strong id="total-price">₦0</strong></p>
+                    </div>
+
+                    <button type="button" id="continue-booking" class="btn-primary" disabled>Continue to passenger details</button>
+                </aside>
+            </div>
+        </main>
+    </div>
+
+    <footer class="footer" id="help-centre">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <h2>MoveSmart</h2>
+                    <p>Connecting Nigeria, one journey at a time.</p>
+                    <p>Travel smarter, book easier.</p>
+
+                    <div class="footer-bar">
+                        <span class="footer-blue"></span>
+                        <span class="footer-green"></span>
+                        <span class="footer-yellow"></span>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#trip-search">Book a trip</a>
+                    <a href="signin.html">My bookings</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <a href="#">Help centre</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Contact us</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <a href="#">Privacy policy</a>
+                    <a href="#">Terms and conditions</a>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MoveSmart Nigeria. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/seat-selection.js"></script>
+</body>
+</html>

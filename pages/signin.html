@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign In | MoveSmart Nigeria</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/signin.css">
+</head>
+
+<body>
+    <main class="signin-layout">
+
+        <section class="signin-brand">
+            <a href="../index.html" class="nav-left">
+                <div class="logo-mark"></div>
+                <span class="logo-text">MoveSmart</span>
+            </a>
+
+            <div class="brand-content">
+                <h1>Every journey begins with a plan.</h1>
+                <p>Sign in to manage your bookings, access your tickets and stay updated on your trips.</p>
+
+                <div class="brand-line"></div>
+                <span>Your journey. In your hands.</span>
+            </div>
+        </section>
+
+        <section class="signin-content">
+            <div class="signin-card">
+
+                <h2>Welcome back</h2>
+                <p>Sign in to your MoveSmart account</p>
+
+                <form id="signin-form" method="post">
+
+                    <div class="field">
+                        <label for="email">Email address</label>
+                        <input type="email" id="email"
+                            placeholder="Enter your email address" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="password">Password</label>
+                        <input type="password" id="password"
+                            placeholder="Enter your password" required>
+                    </div>
+
+                    <button type="button" class="forgot-password" disabled>
+                        Forgot password?
+                    </button>
+
+                    <button type="submit" class="btn-primary" id="signin-btn" disabled>
+                        Sign in
+                    </button>
+
+                    <p id="signin-message" aria-live="polite"></p>
+
+                </form>
+
+                <div class="separator">OR</div>
+
+                <button type="button" class="google-btn" disabled>
+                    Continue with Google
+                </button>
+
+                <p class="account-link">
+                    New to MoveSmart?
+                    <a href="signup.html">Create an account</a>
+                </p>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <script src="../js/signin.js"></script>
+</body>
+</html>

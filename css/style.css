@@ -1,0 +1,192 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+    --navy: #102A43;
+    --blue: #1769AA;
+    --teal: #17A398;
+    --yellow: #F4B544;
+    --background: #F5F8FB;
+    --white: #FFFFFF;
+    --gray: #64748B;
+    --border: #DCE4EC;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--background);
+    color: var(--navy);
+    line-height: 1.5;
+}
+
+a { text-decoration: none; color: inherit; }
+button, input, select { font: inherit; }
+button { cursor: pointer; }
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.navbar, .nav-left, .nav-links, .nav-actions, .nav-menu {
+    display: flex;
+    align-items: center;
+}
+
+.navbar {
+    justify-content: space-between;
+    padding: 24px 0;
+}
+
+.nav-left { gap: 8px; }
+.nav-links { gap: 24px; }
+.nav-actions { gap: 16px; }
+
+.logo-mark {
+    width: 32px;
+    height: 32px;
+    background: url("../images/logo.png") center / cover no-repeat;
+    border-radius: 10px;
+    flex-shrink: 0;
+}
+
+.logo-text { font-size: 20px; font-weight: 700; }
+.nav-links a { font-size: 14px; color: var(--gray); }
+.sign-in { font-size: 14px; font-weight: 600; }
+
+.nav-links a.active, .nav-links a:hover {
+    color: var(--navy);
+    font-weight: 600;
+}
+
+.btn-primary {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    background: var(--blue);
+    color: var(--white);
+    padding: 10px 24px;
+    border: none;
+    border-radius: 10px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
+
+.btn-primary:hover { background: var(--navy); }
+.btn-primary:disabled { opacity: 0.5; cursor: not-allowed; }
+
+.menu-toggle {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 28px;
+    color: var(--navy);
+}
+
+.nav-menu {
+    justify-content: space-between;
+    flex: 1;
+    margin-left: 32px;
+    gap: 24px;
+}
+
+.nav-links a, .nav-actions a { white-space: nowrap; }
+
+.field select {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+    background: var(--white);
+    color: var(--navy);
+}
+
+.field select:focus { outline: 2px solid var(--blue); }
+
+.footer {
+    background: var(--navy);
+    color: var(--white);
+    margin-top: 48px;
+    padding-top: 40px;
+    border-bottom: 24px solid var(--white);
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    gap: 32px;
+    padding-bottom: 32px;
+}
+
+.footer-brand { flex: 1.5; }
+.footer-links { flex: 1; }
+
+.footer-brand h2 { font-size: 28px; margin-bottom: 12px; }
+.footer-links h3 { font-size: 16px; margin-bottom: 12px; }
+
+.footer-brand p, .footer-links a, .footer-bottom p {
+    font-size: 14px;
+    color: #CBD5E1;
+}
+
+.footer-links a { display: block; margin-bottom: 10px; }
+.footer-links a:hover { color: var(--yellow); }
+
+.footer-bar {
+    display: flex;
+    gap: 6px;
+    margin-top: 20px;
+}
+
+.footer-bar span { height: 5px; border-radius: 8px; }
+.footer-blue { width: 64px; background: var(--blue); }
+.footer-green { width: 40px; background: var(--teal); }
+.footer-yellow { width: 24px; background: var(--yellow); }
+
+.footer-bottom {
+    border-top: 1px solid #334E68;
+    padding: 20px 0;
+    text-align: center;
+}
+
+@media (max-width: 960px) {
+    .navbar { flex-wrap: wrap; gap: 16px; }
+    .menu-toggle { display: block; }
+
+    .nav-menu {
+        display: none;
+        flex: 1 1 100%;
+        flex-direction: column;
+        align-items: stretch;
+        margin: 0;
+        gap: 24px;
+        padding: 16px 0;
+    }
+
+    .nav-menu.active { display: flex; }
+
+    .nav-links, .nav-actions {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 16px;
+    }
+
+    .footer-content { flex-wrap: wrap; }
+    .footer-brand, .footer-links { flex: 1 1 40%; }
+}
+
+@media (max-width: 600px) {
+    .footer-content { flex-direction: column; gap: 24px; }
+    .footer-brand, .footer-links { flex: auto; }
+    .footer-bottom p { font-size: 12px; }
+}

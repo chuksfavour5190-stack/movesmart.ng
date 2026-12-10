@@ -1,0 +1,158 @@
+.trip-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    margin: 24px 0;
+}
+
+.trip-heading h1 { font-size: 32px; }
+
+.journey-summary, #trip-count, .trip-card p {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.filter-sidebar, .trip-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.trips-layout, .results-header, .trip-card, .sort-options {
+    display: flex;
+    gap: 16px;
+}
+
+.trips-layout {
+    margin-top: 24px;
+    align-items: flex-start;
+}
+
+.filter-sidebar {
+    width: 240px;
+    flex-shrink: 0;
+}
+
+.filter-sidebar h2 { font-size: 18px; }
+
+.filter-group {
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border);
+}
+
+.filter-group h3 {
+    font-size: 14px;
+    margin-bottom: 12px;
+}
+
+.filter-group label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--gray);
+    margin-bottom: 8px;
+}
+
+.filter-group input { accent-color: var(--blue); }
+
+#fare-range { width: 100%; }
+#fare-value { font-size: 13px; margin-top: 8px; }
+
+.reset-btn {
+    background: none;
+    border: none;
+    color: var(--blue);
+    font-weight: 600;
+    font-size: 13px;
+    margin-top: 16px;
+}
+
+.trip-results {
+    flex: 1;
+    min-width: 0;
+}
+
+.results-header, .trip-card {
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.trip-card:last-child { margin-bottom: 0; }
+
+.sort-options {
+    align-items: center;
+    flex-wrap: wrap;
+    font-size: 13px;
+}
+
+.sort-options select {
+    height: 44px;
+    max-width: 100%;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--white);
+    font-size: 14px;
+}
+
+.sort-options select:focus { outline: 2px solid var(--blue); }
+
+.trip-card h3 { font-size: 16px; }
+
+.departure-info, .arrival-info, .fare-info, .journey-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.journey-info { text-align: center; }
+
+.journey-line {
+    height: 2px;
+    background: var(--blue);
+    margin-bottom: 8px;
+}
+
+.trip-card .seats-left {
+    color: #1E7A4F;
+    font-size: 12px;
+}
+
+#update-search, .select-seat-btn { white-space: nowrap; }
+
+#no-trips {
+    text-align: center;
+    padding: 32px;
+    color: var(--gray);
+}
+
+@media (max-width: 1100px) {
+    .trip-card { flex-wrap: wrap; }
+
+    .departure-info, .arrival-info, .fare-info, .journey-info {
+        flex: 1 1 40%;
+    }
+}
+
+@media (max-width: 900px) {
+    .trips-layout { flex-direction: column; }
+    .filter-sidebar, .trip-results { width: 100%; }
+}
+
+@media (max-width: 600px) {
+    .trip-heading, .results-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #update-search, .select-seat-btn {
+        width: 100%;
+        text-align: center;
+    }
+
+    .trip-heading h1 { font-size: 26px; }
+    .trip-card, .filter-sidebar { padding: 16px; }
+}

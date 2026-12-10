@@ -1,0 +1,163 @@
+.seat-heading {
+    margin: 24px 0;
+}
+
+.seat-heading h1 {
+    font-size: 32px;
+}
+
+.journey-summary {
+    color: var(--gray);
+    font-size: 14px;
+}
+
+.seat-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 24px;
+}
+
+.seat-card, .trip-summary {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.seat-card {
+    flex: 3;
+}
+
+.trip-summary {
+    flex: 2;
+}
+
+.seat-card h2, .trip-summary h2 {
+    font-size: 18px;
+    margin-bottom: 16px;
+}
+
+.driver {
+    font-size: 12px;
+    color: var(--gray);
+    text-transform: uppercase;
+    margin-bottom: 12px;
+}
+
+.seat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr) 16px repeat(2, 1fr);
+    gap: 8px;
+    max-width: 300px;
+}
+
+.seat:nth-child(4n + 3) {
+    grid-column: 4;
+}
+
+.seat {
+    height: 42px;
+    border: none;
+    border-radius: 8px;
+    background: #E6F4EC;
+    color: #1E7A4F;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.seat.selected, .selected-label {
+    background: var(--blue);
+    color: var(--white);
+}
+
+.seat.occupied, .occupied-label {
+    background: var(--border);
+    color: var(--gray);
+}
+
+.seat.occupied {
+    cursor: not-allowed;
+}
+
+.seat-legend {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.seat-legend span {
+    padding: 5px 12px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.available-label {
+    background: #E6F4EC;
+    color: #1E7A4F;
+}
+
+.smart-seats, .selected-seats, .price-summary {
+    border-top: 1px solid var(--border);
+    padding-top: 16px;
+    margin-top: 16px;
+}
+
+.smart-seats h3, .trip-summary h3 {
+    font-size: 16px;
+}
+
+.smart-seats p, .trip-summary p, #seat-message {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.smart-seats button {
+    margin-top: 12px;
+}
+
+#seat-message {
+    margin-top: 12px;
+}
+
+#selected-seats {
+    color: var(--blue);
+}
+
+.price-summary p {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 12px;
+}
+
+.price-summary .total {
+    border-top: 1px solid var(--border);
+    padding-top: 16px;
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--navy);
+}
+
+#continue-booking {
+    width: 100%;
+    margin-top: 12px;
+}
+
+#continue-booking:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+@media (max-width: 768px) {
+    .seat-layout {
+        flex-direction: column;
+    }
+
+    .seat-card, .trip-summary {
+        width: 100%;
+    }
+
+    .seat-heading h1 {
+        font-size: 26px;
+    }
+}

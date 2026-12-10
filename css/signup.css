@@ -1,0 +1,101 @@
+.signup-heading {
+    margin: 24px 0;
+}
+
+.signup-heading h1 { font-size: 24px; }
+
+.signup-heading p, .account-link, .demo-note {
+    font-size: 14px;
+    color: var(--gray);
+}
+
+.signup-card {
+    width: 100%;
+    max-width: 480px;
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+}
+
+.field { margin-bottom: 16px; }
+
+.field label {
+    display: block;
+    font-size: 12px;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.field input {
+    width: 100%;
+    height: 44px;
+    padding: 0 12px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    font-size: 14px;
+}
+
+.field input:focus {
+    outline: 2px solid var(--blue);
+}
+
+#signup-btn {
+    width: 100%;
+    margin-top: 16px;
+}
+
+.account-link {
+    margin-top: 16px;
+    text-align: center;
+}
+
+.account-link a {
+    color: var(--blue);
+    font-weight: 600;
+}
+
+#signup-message {
+    color: #DC2626;
+    font-size: 13px;
+    margin-top: 8px;
+}
+.signup-layout {
+    width: 100%;
+    max-width: 520px;
+    margin: 24px auto 48px;
+}
+
+.signup-layout h1 {
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 8px;
+}
+
+.signup-layout h1 + p {
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 24px;
+}
+
+#signup-form {
+    width: 100%;
+    max-width: 480px;
+    margin: 0 auto;
+}
+
+#signup-form input,
+#signup-form .btn-primary {
+    width: 100%;
+}
+
+@media (max-width: 600px) {
+    .signup-layout h1 {
+        font-size: 26px;
+    }
+}
+
+@media (max-width: 768px) {
+    .signup-heading h1 { font-size: 26px; }
+    .signup-card { padding: 16px; }
+}

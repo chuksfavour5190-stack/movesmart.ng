@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Help Centre | MoveSmart</title>
+
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../css/help-center.css">
+</head>
+<body>
+    <div class="container">
+
+        <header class="navbar">
+            <a href="../index.html" class="nav-left">
+                <div class="logo-mark"></div>
+                <span class="logo-text">MoveSmart</span>
+            </a>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="mobile-menu">☰</button>
+
+            <div class="nav-menu" id="mobile-menu">
+                <nav class="nav-links">
+                    <a href="../index.html">Home</a>
+                    <a href="../index.html#trip-search">Book a trip</a>
+                    <a href="help-centre.html" class="active">Help centre</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <a href="signin.html" class="sign-in">Sign in</a>
+                    <a href="signup.html" class="btn-primary">Create account</a>
+                </div>
+            </div>
+        </header>
+
+        <main class="help-centre">
+            <h1>How can we help?</h1>
+            <p class="help-subtitle">
+                Find answers about booking, payments and your journey.
+            </p>
+
+            <div class="help-search">
+                <label for="help-search">Search help articles</label>
+                <input type="search" id="help-search"
+                    placeholder="Search a question or topic">
+            </div>
+
+            <section class="faq-card" aria-label="Frequently asked questions">
+
+                <details class="faq-item">
+                    <summary>Booking a trip</summary>
+                    <p>Search for your route, select a trip, choose your seat and proceed to checkout.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Payments and refunds</summary>
+                    <p>Review your fare before completing checkout. Contact support for payment or refund enquiries.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Changing or cancelling a booking</summary>
+                    <p>Contact support with your booking reference to request assistance.</p>
+                </details>
+
+                <details class="faq-item">
+                    <summary>Tickets and travel information</summary>
+                    <p>Download your ticket after booking and present it before boarding.</p>
+                </details>
+
+                <p id="no-results" hidden>No matching questions found.</p>
+            </section>
+
+            <section class="support-card">
+                <h2>Still need help?</h2>
+                <p>Contact our support team for assistance with your booking.</p>
+                <p>Email: support@movesmart.example</p>
+
+                <a href="mailto:support@movesmart.example"
+                    class="btn-primary">Contact support</a>
+
+                <small>Example support address for this prototype.</small>
+            </section>
+        </main>
+
+    </div>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/help-centre.js"></script>
+</body>
+</html>

@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>MoveSmart Nigeria</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/home.css">
+</head>
+
+<body>
+
+    <!-- Splash Screen -->
+    <div class="splash-screen" id="splash-screen" hidden aria-hidden="true">
+        <img src="images/splash-logo.png" alt="">
+        <h2>MoveSmart</h2>
+        <p>Your journey, in your hands.</p>
+
+        <div class="splash-bottom">
+            <div class="splash-bars">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+            <p>Travel smarter.</p>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- Navbar -->
+        <header class="navbar">
+            <div class="nav-left">
+                <div class="logo-mark"></div>
+                <span class="logo-text">MoveSmart</span>
+            </div>
+
+            <button class="menu-toggle" id="menu-toggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false"
+                aria-controls="mobile-menu">☰</button>
+
+            <div class="nav-menu" id="mobile-menu">
+                <nav class="nav-links">
+                    <a href="index.html" class="active">Home</a>
+                    <a href="#trip-search">Book a trip</a>
+                    <a href="pages/help-center.html">Help centre</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <a href="pages/signin.html" class="sign-in">Sign in</a>
+                    <a href="pages/signup.html" class="btn-primary">Create account</a>
+                </div>
+            </div>
+        </header>
+
+        <main>
+
+            <!-- Hero Section -->
+            <section class="hero">
+                <div class="left">
+                    <span class="pill">Intercity travel, made simple</span>
+
+                    <h1>Your next journey starts here.</h1>
+
+                    <p>Find trusted bus routes, compare fares and book your seat in a few simple steps.</p>
+
+                    <div class="badges">
+                        <span class="badge">4,850 trips analysed</span>
+                        <span class="badge">Secure digital booking</span>
+                    </div>
+                </div>
+
+                <div class="dark-box">
+                    <p class="box-label">Move with confidence</p>
+                    <h2 class="box-title">Nigeria, connected.</h2>
+
+                    <div class="box-bar">
+                        <span class="bar-blue"></span>
+                        <span class="bar-green"></span>
+                        <span class="bar-yellow"></span>
+                    </div>
+
+                    <p class="box-tagline">A clearer way to get there.</p>
+                </div>
+            </section>
+
+            <!-- Search Section -->
+            <section class="search-card" id="trip-search">
+                <h2 class="search-title">Where would you like to go?</h2>
+
+                <form class="search-form" id="search-form"
+                    action="pages/available-trips.html" method="get">
+
+                    <div class="field">
+                        <label for="from">From</label>
+                        <select id="from" name="from" class="state-select" required>
+                            <option value="">Departure state</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="to">To</label>
+                        <select id="to" name="to" class="state-select" required>
+                            <option value="">Destination state</option>
+                        </select>
+                    </div>
+
+                    <div class="field">
+                        <label for="date">Date</label>
+                        <input type="date" id="date" name="date" required>
+                    </div>
+
+                    <div class="field">
+                        <label for="passengers">Passengers</label>
+                        <input type="number" id="passengers" name="passengers"
+                            min="1" max="10" value="1" required>
+
+                        <div class="passenger-arrows">
+                            <button type="button" id="increase"
+                                aria-label="Increase passengers">▲</button>
+
+                            <button type="button" id="decrease"
+                                aria-label="Decrease passengers">▼</button>
+                        </div>
+                    </div>
+
+                    <button type="submit" class="btn-primary search-btn">
+                        Search trips
+                    </button>
+
+                </form>
+
+                <p id="search-error" aria-live="polite"></p>
+            </section>
+
+            <!-- Popular Routes -->
+            <section class="routes">
+                <div class="routes-head">
+                    <h2 class="routes-title">Popular routes</h2>
+                    <span class="routes-note">Based on 2019–2023 trip records</span>
+                </div>
+
+                <div class="route-cards">
+
+                    <article class="route-card">
+                        <h3>Kano – Katsina</h3>
+                        <p class="route-sub">High-demand corridor</p>
+
+                        <div class="route-foot">
+                            <span class="trips">1,236 trips</span>
+                            <a href="pages/available-trips.html?from=Kano&amp;to=Katsina"
+                                class="explore">Explore route →</a>
+                        </div>
+                    </article>
+
+                    <article class="route-card">
+                        <h3>Abuja – Kaduna</h3>
+                        <p class="route-sub">High-demand corridor</p>
+
+                        <div class="route-foot">
+                            <span class="trips">1,229 trips</span>
+                            <a href="pages/available-trips.html?from=Abuja&amp;to=Kaduna"
+                                class="explore">Explore route →</a>
+                        </div>
+                    </article>
+
+                    <article class="route-card">
+                        <h3>Kaduna – Kano</h3>
+                        <p class="route-sub">High-demand corridor</p>
+
+                        <div class="route-foot">
+                            <span class="trips">1,194 trips</span>
+                            <a href="pages/available-trips.html?from=Kaduna&amp;to=Kano"
+                                class="explore">Explore route →</a>
+                        </div>
+                    </article>
+
+                    <article class="route-card">
+                        <h3>Lagos – Abuja</h3>
+                        <p class="route-sub">High-demand corridor</p>
+
+                        <div class="route-foot">
+                            <span class="trips">1,191 trips</span>
+                            <a href="pages/available-trips.html?from=Lagos&amp;to=Abuja"
+                                class="explore">Explore route →</a>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- Features -->
+            <section class="features">
+                <div class="feature feature-blue">
+                    <h3>Seat choice</h3>
+                    <p>Choose your seat</p>
+                </div>
+
+                <div class="feature feature-yellow">
+                    <h3>Trip updates</h3>
+                    <p>Stay informed on departures</p>
+                </div>
+
+                <div class="feature feature-green">
+                    <h3>Secure payments</h3>
+                    <p>Clear, trackable digital payments</p>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer" id="help-centre">
+        <div class="container">
+
+            <div class="footer-content">
+
+                <div class="footer-brand">
+                    <h2>MoveSmart</h2>
+                    <p>Connecting Nigeria, one journey at a time.</p>
+                    <p>Travel smarter, book easier.</p>
+
+                    <div class="footer-bar">
+                        <span class="footer-blue"></span>
+                        <span class="footer-green"></span>
+                        <span class="footer-yellow"></span>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Quick Links</h3>
+                    <a href="index.html">Home</a>
+                    <a href="index.html#trip-search">Book a trip</a>
+                    <a href="index.html#help-centre">My bookings</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Support</h3>
+                    <a href="index.html#help-centre">Help centre</a>
+                    <a href="#">FAQs</a>
+                    <a href="#">Contact us</a>
+                </div>
+
+                <div class="footer-links">
+                    <h3>Legal</h3>
+                    <a href="#">Privacy policy</a>
+                    <a href="#">Terms and conditions</a>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 MoveSmart Nigeria. All rights reserved.</p>
+            </div>
+
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/home.js"></script>
+
+</body>
+
+</html>
